@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tcs",
+  "info": {
+    "singularName": "tc",
+    "pluralName": "tcs",
+    "displayName": "Transfer Certificate",
+    "description": "Student Transfer Certificates with PDF upload"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "studentName": {
+      "type": "string",
+      "required": true
+    },
+    "dateOfBirth": {
+      "type": "date",
+      "required": true
+    },
+    "slug": {
+      "type": "string",
+      "unique": true
+    },
+    "tcDocument": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "files"
+      ]
+    },
+    "issueDate": {
+      "type": "date"
+    },
+    "remarks": {
+      "type": "text"
+    }
+  }
+}
